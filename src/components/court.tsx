@@ -129,6 +129,9 @@ export function Court({
                 <Link href="/learn" className="block px-3 py-2 text-sm hover:bg-[#1c140c]/8" onClick={() => setMenuOpen(false)}>
                   Rules learned
                 </Link>
+                <Link href="/unrivaled" className="block px-3 py-2 text-sm hover:bg-[#1c140c]/8" onClick={() => setMenuOpen(false)}>
+                  Unrivaled
+                </Link>
                 <Link href="/stats" className="block px-3 py-2 text-sm hover:bg-[#1c140c]/8" onClick={() => setMenuOpen(false)}>
                   Stats
                 </Link>

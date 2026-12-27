@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
+import { LeagueSwitch } from "@/components/league-switch";
 import { Shell } from "@/components/shell";
 import { DEMO_CARD } from "@/lib/demo-meta";
 import { SCOREBOARD_POLL_MS } from "@/lib/config";
@@ -55,6 +56,12 @@ export function GamesBoard() {
         </h1>
         <p className="mt-3 max-w-xl text-[16px] leading-6">
           For when the broadcast loses you. Open a game, tap the button, get the rule in plain words.
+        </p>
+        <LeagueSwitch current="nba" />
+        <p className="mt-2 text-sm">
+          Unrivaled is the 3-on-3 league.{" "}
+          <Link href="/unrivaled" className="underline underline-offset-2">Open the Unrivaled board</Link>
+          {" "}for clubs, the Season 3 schedule, and how a winning-score quarter works.
         </p>
         <p className="mt-4 font-display text-sm uppercase tracking-wide text-[#1c140c]/70">
           {today || "Today"}

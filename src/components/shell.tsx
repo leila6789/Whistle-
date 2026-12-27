@@ -8,6 +8,7 @@ import { cn } from "@/lib/utils";
 
 const LINKS = [
   { href: "/", label: "Games" },
+  { href: "/unrivaled", label: "Unrivaled" },
   { href: "/learn", label: "Rules" },
   { href: "/stats", label: "Stats" },
 ];
@@ -21,9 +22,14 @@ export function Shell({ children }: { children: React.ReactNode }) {
           <Mark />
           Whistle
         </Link>
-        <nav className="flex items-center gap-4 font-display text-sm uppercase tracking-wide">
+        <nav className="flex items-center gap-3 font-display text-sm uppercase tracking-wide sm:gap-4">
           {LINKS.map((link) => {
-            const active = link.href === "/" ? pathname === "/" : pathname.startsWith(link.href);
+            const active =
+              link.href === "/"
+                ? pathname === "/"
+                : link.href === "/unrivaled"
+                  ? pathname.startsWith("/unrivaled")
+                  : pathname.startsWith(link.href);
             return (
               <Link
                 key={link.href}

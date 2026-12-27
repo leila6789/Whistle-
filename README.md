@@ -1,6 +1,6 @@
 # Whistle
 
-NBA, in plain English.
+NBA, in plain English. Unrivaled 3-on-3 is on its own board.
 
 Whistle is a live companion for people who do not know the rules yet. Open a game, and when the broadcast loses you, tap **What just happened?** It explains the play you just saw: who did it, what the rule is, and why it matters in this game.
 
@@ -15,7 +15,15 @@ Whistle is a live companion for people who do not know the rules yet. Open a gam
 - **Rules learned.** Opening an explanation marks that rule in this browser. Scrolling past a play does not. The Rules page shows progress.
 - **Stats.** Thumbs up or down on an explanation, plus how long the template took. Clear rating and median time are computed from those samples. A dash means there is no sample. Nothing is seeded.
 
-Whistle is not affiliated with the NBA or ESPN.
+Whistle is not affiliated with the NBA, ESPN, or Unrivaled.
+
+## Unrivaled
+
+The **Unrivaled** tab is a plain-English guide to the women’s 3-on-3 league: how a winning-score game works, the eight Season 3 clubs and rosters, the 2027 schedule, 2026 standings and leaders, and a walkthrough of the 2026 championship.
+
+Season 3 tips January 8, 2027. Until then there is no live 2027 standing. Club, schedule, and 2026 numbers are a saved snapshot from public Unrivaled pages, dated December 27, 2026. The hub also asks TheSportsDB, a free community feed, for the next tip and the last final. If that feed fails or returns a club name Whistle does not recognize, the snapshot stays on screen.
+
+Unrivaled’s site terms do not allow automated scraping, so Whistle does not crawl unrivaled.basketball at runtime. ESPN’s public NBA feed does not cover this league.
 
 ## Architecture
 
