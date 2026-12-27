@@ -17,9 +17,9 @@ const body = Source_Sans_3({
 });
 
 export const metadata: Metadata = {
-  title: "Whistle — NBA in plain English",
+  title: "Whistle — basketball in plain English",
   description:
-    "A live NBA companion that explains what just happened, for people who don't know the rules yet.",
+    "A live NBA companion that explains what just happened, plus an Unrivaled 3-on-3 guide, for people who don't know the rules yet.",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
